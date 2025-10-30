@@ -1,0 +1,24 @@
+
+#product-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+#product {
+    border: 1px solid #ddd;
+    padding: 10px;
+    width: 200px;
+    background-color: #fafafa;
+}
+
+#product img {
+    width: 100%;
+}
+
+#toggleBtn {
+    margin-top: 30px;
+    margin-left: 49%;
+    background-color: red;
+}
